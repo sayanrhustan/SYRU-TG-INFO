@@ -1,23 +1,26 @@
-# SYRU TG INFO
+# SYRU INFO HUNTER
 
-**Multi Tool: Telegram Info + Number Info (with Country)**
+**Telegram + Phone + Country OSINT tool for Termux**
 ⚡ **Powered by Sayan Rhustan**
 
 ---
 
 ## ✨ Features
 
-- ✅ Telegram username/id → user info
-- ✅ 10-digit number → number + country + carrier
-- ✅ Country flag emoji 🇮🇳 🇵🇰 🇧🇩 🇺🇸 (50+ countries)
-- ✅ Colorful terminal output (Termux friendly)
-- ✅ Loading spinner
-- ✅ Interactive menu + CLI arguments
-- ✅ Powered by INTELX API
+- ✅ TG username → name, ID, username (auto phone detect)
+- ✅ Phone → country 🇮🇳, carrier, region, circle
+- ✅ Chain: TG → phone → country (auto or manual)
+- ✅ 60+ country flags
+- ✅ Retry logic + error handling
+- ✅ Beautiful boxed output
+- ✅ Spinner animation
+- ✅ CLI args + interactive menu
+- ✅ `--json` / `--save` output modes
+- ✅ `--no-color` for piping
 
 ---
 
-## 🚀 Installation (Termux)
+## 🚀 Install (Termux)
 
 ```bash
 pkg update && pkg upgrade -y
@@ -25,4 +28,4 @@ pkg install python git -y
 git clone https://github.com/sayanrhustan/SYRU-TG-INFO.git
 cd SYRU-TG-INFO
 pip install -r requirements.txt
-python syru_tg_info.py
+python syru.py
