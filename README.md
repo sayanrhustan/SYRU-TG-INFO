@@ -1,17 +1,18 @@
 # SYRU TG INFO
 
-**Telegram User Information Tool**
+**Multi Tool: Telegram Info + Number Info (with Country)**
 ⚡ **Powered by Sayan Rhustan**
 
 ---
 
 ## ✨ Features
 
-- ✅ Telegram username বা ID দিয়ে user info
+- ✅ Telegram username/id → user info
+- ✅ 10-digit number → number + country + carrier
+- ✅ Country flag emoji 🇮🇳 🇵🇰 🇧🇩 🇺🇸 (50+ countries)
 - ✅ Colorful terminal output (Termux friendly)
-- ✅ Loading spinner animation
-- ✅ Full error handling
-- ✅ CLI argument support
+- ✅ Loading spinner
+- ✅ Interactive menu + CLI arguments
 - ✅ Powered by INTELX API
 
 ---
